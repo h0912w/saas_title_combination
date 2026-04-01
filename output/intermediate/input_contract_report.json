@@ -1,0 +1,30 @@
+{
+  "pipeline_version": "v1",
+  "generated_at": "2026-04-01T13:37:22.722530Z",
+  "resolved_source": "jsonl",
+  "source_file": "C:\\Users\\h0912\\claude_project\\saas_title_combination\\input\\saas_words.jsonl",
+  "input_type": "jsonl",
+  "fields_available": [
+    "word",
+    "normalized_word",
+    "decision",
+    "candidate_modes",
+    "confidence",
+    "risk_flags",
+    "source_file",
+    "source_line",
+    "pipeline_version"
+  ],
+  "auxiliary_files": [],
+  "warnings": [],
+  "run_summary_file": null,
+  "words_loaded": 14,
+  "words_skipped": 1,
+  "words_duplicates": 0,
+  "skipped_sample": [
+    {
+      "word": "draft",
+      "reason": "decision=reject"
+    }
+  ]
+}

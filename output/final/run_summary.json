@@ -1,0 +1,15 @@
+{
+  "pipeline_version": "v1",
+  "run_started_at": "2026-04-01T13:37:19.963119Z",
+  "run_completed_at": "2026-04-01T13:37:46.664374Z",
+  "input_source": "jsonl",
+  "input_file": "saas_words.jsonl",
+  "total_combinations": 64155,
+  "output_files": {
+    "intermediate_jsonl": "output/intermediate/title_combinations.jsonl",
+    "intermediate_summary": "output/intermediate/title_combinations_summary.json",
+    "final_csv": "output/final/title_combinations.csv",
+    "final_xlsx": "output/final/title_combinations_review.xlsx"
+  },
+  "status": "completed"
+}

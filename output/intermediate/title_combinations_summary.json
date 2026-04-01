@@ -1,0 +1,26 @@
+{
+  "pipeline_version": "v1",
+  "generated_at": "2026-04-01T13:37:22.716552Z",
+  "input_source": "jsonl",
+  "input_file": "saas_words.jsonl",
+  "word_count_accepted": 14,
+  "word_count_skipped": 1,
+  "word_count_duplicates": 0,
+  "total_combinations": 64155,
+  "rejected_duplicate_combinations": 0,
+  "by_generation_path": {
+    "2word_direct": 182,
+    "2word_with_connector": 2912,
+    "3word_direct": 364,
+    "3word_with_connector": 11648,
+    "4word_direct": 1001,
+    "4word_with_connector": 48048
+  },
+  "by_token_count": {
+    "2": 182,
+    "3": 3276,
+    "4": 12649,
+    "5": 48048
+  },
+  "ai_review_status": "pending"
+}

@@ -1,0 +1,9 @@
+{
+  "pipeline_version": "v1",
+  "status": "pending_ai_review",
+  "note": "Populate this file by running the qa-chief-council agent via the main-orchestrator.",
+  "total_reviewed": 0,
+  "findings_count": 0,
+  "disagreements_count": 0,
+  "approval_status": "pending"
+}

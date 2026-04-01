@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Output files (large generated files)
+output/intermediate/title_combinations.jsonl
+output/final/title_combinations.csv
+output/final/title_combinations_review.xlsx
+
+# Keep output directory structure but not large generated files
+# Small metadata files are tracked
